@@ -1,104 +1,36 @@
-# 🐕 Выбери своего щенка
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-Современный лендинг для подбора породы собаки на основе характеристик.
+## Getting Started
 
-**Стек:** React 19, Next.js 15 (App Router), Tailwind CSS, Framer Motion, Lucide React
-
----
-
-## 📖 Документация
-
-- **[QUICK_START.md](./QUICK_START.md)** — инициализация за 5 минут (начните отсюда!)
-- **[SETUP.md](./SETUP.md)** — подробные шаги инициализации
-- **[ARCHITECTURE.md](./ARCHITECTURE.md)** — структура компонентов и архитектура
-
----
-
-## 🚀 Быстрый старт
+First, run the development server:
 
 ```bash
-# 1. Инициализация Next.js
-npx create-next-app@latest . --typescript --tailwind --eslint
-
-# 2. Установка зависимостей
-npm install framer-motion lucide-react
-
-# 3. Создание папок
-mkdir -p app/components app/data app/types public/dogs
-
-# 4. Запуск dev-сервера
 npm run dev
-
-# Откройте http://localhost:3000
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
 ```
 
-**Подробные инструкции см. в [QUICK_START.md](./QUICK_START.md)**
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
----
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-## 📂 Структура проекта
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-```
-app/
-├── components/       # React компоненты
-├── data/            # Mock-данные
-├── types/           # TypeScript типы
-└── lib/             # Утилиты
+## Learn More
 
-public/dogs/         # Изображения щенков
-```
+To learn more about Next.js, take a look at the following resources:
 
-Полное описание см. в [ARCHITECTURE.md](./ARCHITECTURE.md)
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
----
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## 🎯 Функционал
+## Deploy on Vercel
 
-- ✅ Динамическая фильтрация по параметрам
-- ✅ Интерактивные карточки с эффектом hover
-- ✅ Модальное окно для сравнения двух пород
-- ✅ Адаптивный дизайн (мобильный-планшет-ПК)
-- ✅ Оптимизированные изображения (next/image)
-- ✅ Плавные анимации (Framer Motion)
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
----
-
-## 🛠️ Команды разработки
-
-```bash
-npm run dev      # Запуск dev-сервера
-npm run build    # Сборка для production
-npm start        # Запуск production версии
-npm run lint     # Проверка кода ESLint
-```
-
----
-
-## 📱 Поддерживаемые устройства
-
-- ✅ Мобильные (320px+)
-- ✅ Планшеты (768px+)
-- ✅ Десктопы (1024px+)
-
----
-
-## 🐕 Что дальше?
-
-1. Инициализируйте проект (см. [QUICK_START.md](./QUICK_START.md))
-2. Изучите архитектуру в [ARCHITECTURE.md](./ARCHITECTURE.md)
-3. Разработайте компоненты в порядке:
-   - `types/dog.ts` — типы
-   - `data/dogs.ts` — данные
-   - `components/Hero.tsx` — заголовок
-   - `components/Filters.tsx` — фильтры
-   - `components/DogCard.tsx` — карточка
-   - `components/DogCatalog.tsx` — каталог с логикой
-   - `components/ComparisonModal.tsx` — сравнение
-   - `components/FAQ.tsx` — FAQ
-   - `app/page.tsx` — главная страница
-
----
-
-**Вопросы?** Проверьте документацию или смотрите комментарии в коде.
-
-Happy coding! 🚀
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
